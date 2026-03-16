@@ -1,0 +1,40 @@
+body{
+    background-color: black;
+}
+
+.calc{
+    width: 450px;
+    margin: 60px auto;
+    background-color: white;
+    padding: 10px;
+}
+
+#display{
+    width: 98%;
+    height: 40px;
+   background-color: white;
+   border: 2px solid lightgray;
+   margin-bottom: 20px;
+   border-radius: 20px;
+}
+
+.buttons{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 10px;
+}
+
+button{
+    padding: 15px;
+    background-color: lightgray;
+    border-radius: 10px;
+}
+
+.zero{
+  grid-column: 1/5;
+}
+
+.bold{
+    font-weight: 800;
+    background-color: gray;
+}
